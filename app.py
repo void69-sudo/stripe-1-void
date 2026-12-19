@@ -18,7 +18,7 @@ PAYPAL_CF = "https://www.paypal.com/smart/card-fields"
 
 PAYPAL_CLIENT_ID = "AR--FWT9mM3w4HipjRVzJce39_WCWgn4fRFC09dMHTmQUDTZYwl5dzIWWfjYBeUIUJFGMdmKrAdbIQO4"
 
-AMOUNT = "5.00"
+AMOUNT = "1.00"
 FIRST_NAME = "hoang"
 LAST_NAME = "thai"
 EMAIL = "duonghoangthai61@gmail.com"
